@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1A237E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Trivia\nProgramación"
+        android:textSize="36sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"/>
+
+    <EditText
+        android:id="@+id/etNombreJugador"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingresa tu nombre"
+        android:textColorHint="#BBBBBB"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FFFFFF"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnInicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="JUGAR"
+        android:textSize="18sp"
+        android:backgroundTint="#FF6F00"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnPuntuacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🏆 Puntuaciones"
+        android:textSize="16sp"
+        android:backgroundTint="#283593"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnDesarrolladores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="👨‍💻 Desarrolladores"
+        android:textSize="16sp"
+        android:backgroundTint="#283593"/>
+</LinearLayout>
