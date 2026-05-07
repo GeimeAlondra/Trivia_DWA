@@ -35,6 +35,7 @@
         android:layout_height="wrap_content"
         android:text="JUGAR"
         android:textSize="18sp"
+        android:textColor="@color/white"
         android:backgroundTint="#FF6F00"
         android:layout_marginBottom="12dp"/>
 
@@ -44,6 +45,7 @@
         android:layout_height="wrap_content"
         android:text="🏆 Puntuaciones"
         android:textSize="16sp"
+        android:textColor="@color/white"
         android:backgroundTint="#283593"
         android:layout_marginBottom="12dp"/>
 
@@ -53,5 +55,6 @@
         android:layout_height="wrap_content"
         android:text="👨‍💻 Desarrolladores"
         android:textSize="16sp"
+        android:textColor="@color/white"
         android:backgroundTint="#283593"/>
 </LinearLayout>

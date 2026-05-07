@@ -42,8 +42,9 @@
         android:id="@+id/botonVerPuntajes"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Ver Puntuaciones"
+        android:text="Ver puntuaciones"
         android:textSize="16sp"
+        android:textColor="@color/white"
         android:backgroundTint="#FF6F00"
         android:layout_marginBottom="12dp"/>
 
@@ -53,5 +54,6 @@
         android:layout_height="wrap_content"
         android:text="Jugar de nuevo"
         android:textSize="16sp"
+        android:textColor="@color/white"
         android:backgroundTint="#283593"/>
 </LinearLayout>
